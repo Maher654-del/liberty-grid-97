@@ -1,0 +1,6 @@
+{
+  "name": "Liberty Grid '97",
+  "description": "Top-down open-world crime and living city sandbox inspired by classic Grand Theft Auto, featuring 2.5D extruded city blocks, dynamic traffic, citizen daily routines, driving physics, and payphone missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
